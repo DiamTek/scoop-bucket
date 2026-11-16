@@ -1,12 +1,8 @@
-<h1 align="center">DiamTek Scoop Bucket</h1>
+# DiamTek Scoop Bucket
 
-<p align="center">
-  Official <a href="https://scoop.sh">Scoop</a> bucket for DiamTek software and utilities on Windows.
-</p>
+Official [Scoop](https://scoop.sh) bucket for DiamTek software and utilities on Windows.
 
----
-
-## 📦 Installation & Usage
+## Installation & Usage
 
 ### 1. Add this Bucket to Scoop
 
@@ -20,17 +16,13 @@ scoop bucket add diamtek https://github.com/DiamTek/scoop-bucket
 scoop install jvm
 ```
 
----
-
-## 📋 Available Applications
+## Available Applications
 
 | Application | Manifest | Description |
 |---|---|---|
 | **JVM** | [`jvm`](bucket/jvm.json) | Native Java Version Manager & SDKMAN! alternative for Windows |
 
----
-
-## 🔄 Updating Applications
+## Updating Applications
 
 To update this bucket and all installed apps:
 
@@ -45,9 +37,7 @@ Or update JVM specifically:
 scoop update jvm
 ```
 
----
-
-## 🗑️ Removing
+## Removing
 
 ```powershell
 # Uninstall JVM
@@ -57,8 +47,6 @@ scoop uninstall jvm
 scoop bucket rm diamtek
 ```
 
----
-
-## 📄 License
+## License
 
 The bucket manifests and repository are released under the [MIT License](LICENSE). Applications installed via this bucket have their own respective licenses.
