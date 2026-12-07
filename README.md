@@ -21,6 +21,7 @@ scoop install jvm
 | Application | Manifest | Description |
 |---|---|---|
 | **JVM** | [`jvm`](bucket/jvm.json) | Native Java Version Manager & SDKMAN! alternative for Windows |
+| **diam-audio** | [`diam-audio`](bucket/diam-audio.json) | Zero-dependency, memory-safe real-time voice DSP & constant-size Opus engine in pure Rust |
 
 ## Updating Applications
 
